@@ -33,7 +33,7 @@ In this project:
 3.  **Model the data:** facts and dimensions, ready for reports.
 4.  **Analyze it:** answer business questions with SQL.
 
-## Project Requirements
+### Project Requirements
 
 ### Building the Data Warehouse
 
@@ -51,7 +51,7 @@ Develop a modern data warehouse using SQL Server to consolidate sales data, enab
 
 ## BI: Analytics & Reporting (Data Analytics)
 
-### Objective
+#### Objective
 Develop SQL-based analytics to deliver detailed insights into:
 - **Customer Behavior**
 - **Product Performance**
