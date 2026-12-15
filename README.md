@@ -3,6 +3,8 @@
 Welcome to the **Data Warehouse and Analytics Project** repository.
 This project demonstrates a comprehensive data warehousing and analytics solution, from building a data warehouse to generating actionable insights. Degined as a portfolio project, it highlights industry bet practices in data engineering and analytics.
 
+---
+
 sql-data-warehouse-project/
 ├── 00_setup/               the setup guide, and the one-click Docker start for Mac
 ├── 01_datasets/            the six source files the project loads
@@ -15,6 +17,8 @@ sql-data-warehouse-project/
 │   ├── silver/             cleans and prepares the data
 │   └── gold/               builds the tables for analysis
 └── 04_tests/               checks the quality of the silver and gold data
+
+---
 
 ### Data Architecture
 The data architecture for this project follows medallion Architecture bronze, silver and gold layers:
