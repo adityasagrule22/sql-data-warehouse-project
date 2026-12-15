@@ -21,7 +21,7 @@ The data architecture for this project follows medallion Architecture bronze, si
 1. **Bronze layer:** Stores raw data as-is from the source systems. Data is ingested from CSV files into SQL Server Database.
 2. **Silver layer:** This layer includes data cleansing, standardization and normalization processes to prepare data for analysis.
 3. **Gold layer:** Houses business-ready data modeled into a star schema required for reporting and analytics.
-
+---
 ### Project Overview
 In this project:
 1. **Design the architecture:** a modern data warehouse with three layers, bronze, silver and gold.
